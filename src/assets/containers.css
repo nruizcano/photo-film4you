@@ -1,0 +1,8 @@
+.info-container {
+  display: flex;
+  background-color: white;
+}
+
+.dark .info-container {
+  background-color: #334155;
+}

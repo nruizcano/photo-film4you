@@ -1,0 +1,308 @@
+{
+  "trashBinButton": {
+    "remove": "Remove"
+  },
+  "userButton": {
+    "user": "User",
+    "logIn": "Log in",
+    "myAccount": "My account",
+    "administratorDashboard": "Administrator dashboard",
+    "logOut": "Log out"
+  },
+
+  "catalogProductContainer": {
+    "day": "day"
+  },
+  "categoryContainer": {
+    "belongsTo": "Belongs to"
+  },
+  "productContainer": {
+    "category": "Category",
+    "brand": "Brand",
+    "model": "Model",
+    "price": "Price",
+    "day": "day"
+  },
+
+  "categoriesNavigationBar": {
+    "all": "All"
+  },
+
+  "popup": {
+    "submitError": "Error submitting",
+    "deleteSuccess": "Deleted"
+  },
+  "categoryPopup": {
+    "createSuccess": "Category created successfully",
+    "editSuccess": "Category edited successfully",
+    "elemAlreadyExists": "¡A category with the same name already exists!",
+    "editCategory": "Edit category",
+    "newCategory": "New category",
+    "name": "Name",
+    "insertName": "Insert name",
+    "description": "Description",
+    "insertDescription": "Insert description",
+    "parentId": "Parent category",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "create": "Create"
+  },
+  "deletePopup": {
+    "areYouSure": "Are you sure you want to delete it?",
+    "cancel": "Cancel",
+    "delete": "Delete"
+  },
+  "incidentPopup": {
+    "createSuccess": "Incident reported successfully",
+    "editSuccess": "Incident status updated successfully",
+    "elemAlreadyExists": "An incident for this rental request already exists!",
+    "updateIncidentStatus": "Update incident status",
+    "tellUsAbout": "Tell us about the incident",
+    "type": "Type",
+    "insertDescription": "Describe the problem",
+    "status": "Status",
+    "Open": "Open",
+    "Closed": "Closed",
+    "cancel": "Cancel",
+    "report": "Report",
+    "edit": "Update"
+  },
+  "itemPopup": {
+    "createSuccess": "Item created successfully and added to the corresponding product",
+    "editSuccess": "Item edited successfully",
+    "elemAlreadyExists": "An item with the same serial number already exists!",
+    "editItem": "Edit item",
+    "newItem": "New item",
+    "serialNumber": "Serial number",
+    "insertSerialNumber": "Insert serial number",
+    "product": "Product",
+    "status": "Status",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "create": "Create"
+  },
+  "logOutPopup": {
+    "logOutMsg": "You were logged out",
+    "areYouSure": "Are you sure you want to log out?",
+    "no": "No",
+    "yes": "Yes"
+  },
+  "productPopup": {
+    "createSuccess": "Product created successfully and added to the catalog",
+    "editSuccess": "Product edited successfully",
+    "elemAlreadyExists": "A product with the same name already exists!",
+    "uploadImageError": "Error uploading the image. Please try again.",
+    "editProduct": "Edit product",
+    "newProduct": "New product",
+    "name": "Name",
+    "insertName": "Insert name",
+    "description": "Description",
+    "insertDescription": "Insert description",
+    "dailyPrice": "Daily price",
+    "insertDailyPrice": "Insert daily price",
+    "brand": "Brand",
+    "insertBrand": "Insert brand",
+    "model": "Model",
+    "insertModel": "Insert model",
+    "category": "Category",
+    "image": "Image",
+    "insertImage": "Insert image",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "create": "Create"
+  },
+  "reviewPopup": {
+    "createSuccess": "Review posted successfully",
+    "editSuccess": "Review edited successfully",
+    "elemAlreadyExists": "You have already reviewed this product!",
+    "giveOpinion": "Share your opinion",
+    "insertComments": "Add some comments",
+    "cancel": "Cancel",
+    "post": "Post"
+  },
+
+  "productStatus": {
+    "outOfStock": "Out of stock",
+    "lastUnits": "Last units!",
+    "inStock": "In stock",
+    "unknown": "Unknown stock"
+  },
+  "itemStatus": {
+    "operational": "Operational",
+    "nonOperational": "Non operational"
+  },
+  "rentalStatus": {
+    "requested": "Requested",
+    "inProgress": "In progress",
+    "completed": "Completed",
+    "unknown": "Unknown status"
+  },
+  "incidentTypes": {
+    "payment": "Payment",
+    "productNotReceived": "Product not received",
+    "productLost": "Product lost",
+    "productDamaged": "Product damaged",
+    "other": "Other"
+  },
+  "incidentStatus": {
+    "open": "Open",
+    "closed": "Closed"
+  },
+  "reviewStatus": {
+    "reviewed": "Reviewed",
+    "notReviewed": "Not reviewed",
+    "cantReview": "Can't review yet",
+    "unknown": "Unknown status"
+  },
+
+  "cartView": {
+    "notEnoughStock": "Not enough stock!",
+    "createRentalSuccess": "Rental was requested successfully!",
+    "createRentalError": "Error requesting the rental. Please try again.",
+    "cart": "Cart",
+    "clearCart": "Clear cart",
+    "day": "day",
+    "quantity": "Units",
+    "select": "Select",
+    "total": "Total",
+    "proceedToCheckout": "Proceed to checkout"
+  },
+  "catalogView": {
+    "searchResults": "Search results",
+    "welcome": "Welcome to Photo&Film4You!",
+    "shortMessage": "Explore our selection of high-quality photography equipment and find the perfect tools to capture unforgettable moments.",
+    "mainMessage": "Whether you're a professional or an enthusiast, you'll find the ideal gear for any project: from state-of-the-art cameras to lenses, tripods, lighting, and other essential accessories. Our catalog is designed to meet various needs, whether it's portrait photography, landscapes, events, or audiovisual production.",
+    "mission": "We are passionate about photography and strive to offer you an intuitive and accessible experience, allowing you to explore, compare, and select the equipment that best suits your style and needs.",
+    "searchProduct": "Search product",
+    "priceAscending": "Price ascending",
+    "priceDescending": "Price descending",
+    "clearOrder": "Clear order",
+    "emptySection": "This section is empty"
+  },
+  "dashboardView": {
+    "myProfile": "My profile",
+    "rentalRequests": "Rental requests",
+    "incidents": "Incidents",
+    "reviews": "Reviews",
+    "manageCatalog": "Manage catalog",
+    "categories": "Categories",
+    "products": "Products",
+    "items": "Items",
+    "menu": "Menu"
+  },
+  "forgotPasswordView": {
+    "resetSuccess": "An email was sent with a reset link. Please check your email inbox.",
+    "resetError": "Error resetting your password. Please try again.",
+    "resetPassword": "Reset password",
+    "email": "Email",
+    "insertEmail": "Insert email",
+    "goBack": "Go back",
+    "sendResetLink": "Send reset link"
+  },
+  "incidentsView": {
+    "incidents": "Incidents",
+    "noIncidents": "There are no incident reports yet",
+    "goToRental": "Go to rental"
+  },
+  "manageCatalogElementView": {
+    "categories": "Categories",
+    "products": "Products",
+    "items": "Items",
+    "edit": "Edit",
+    "addNew": "Add new",
+    "noCategories": "There are no categories or sub-categories yet",
+    "noItems": "There are no items yet",
+    "noProducts": "There are no products yet"
+  },
+  "productDetailsView": {
+    "selectDates": "Select dates",
+    "alreadyInCart": "This product is already in your cart",
+    "addToCartSuccess": "The product was added to your cart!",
+    "addToCartError": "Error adding the product to your cart. Please try again.",
+    "price": "Price",
+    "day": "day",
+    "select": "Select",
+    "hearFromCustomers": "Hear from customers!",
+    "postReview": "Post a review",
+    "noReviews": "There are no reviews yet"
+  },
+  "profileView": {
+    "emailAddressInvalid": "The email address is invalid",
+    "tooManyEmailChangeRequests": "Too many email change requests. Please try again later.",
+    "editProfileError": "Error updating your profile. Please try again.",
+    "editProfileSuccess": "Profile was edited successfully!",
+    "changePfpError": "Error changing your profile picture. Please try again.",
+    "changePasswordSuccess": "An email was sent with a link to change your password",
+    "changePasswordError": "Error changing your password. Please try again.",
+    "changePfp": "Change profile picture",
+    "hello": "Hello",
+    "fullName": "Full name",
+    "insertFullName": "Insert full name",
+    "email": "Email address",
+    "insertEmail": "Insert email address",
+    "phoneNumber": "Phone number",
+    "insertPhoneNumber": "Insert phone number",
+    "changePassword": "Change password",
+    "editProfile": "Edit profile"
+  },
+  "rentalsView": {
+    "rentalRequests": "Rental requests",
+    "noRentals": "There are no rental requests",
+    "help": "Help",
+    "noIncident": "No incident"
+  },
+  "resetPasswordView": {
+    "resetSuccess": "Password was reset successfully!",
+    "resetError": "Error resetting your password. Please try again.",
+    "resetPassword": "Reset password",
+    "newPassword": "New password",
+    "validPassword": "Valid password",
+    "invalidPassword": "Your password must be at least 8 characters long and include at least one uppercase letter and one special character",
+    "confirmPassword": "Confirm password",
+    "passwordsMatch": "Passwords match",
+    "passwordsDontMatch": "Passwords don't match!",
+    "reset": "Reset"
+  },
+  "reviewsView": {
+    "reviews": "Reviews",
+    "noReviews": "There are no reviews yet"
+  },
+  "userLoginView": {
+    "emailNotConfirmed": "Please confirm your email before logging in",
+    "invalidCredentials": "Invalid credentials",
+    "logInError": "Error logging in. Please try again.",
+    "hello": "Hello",
+    "introduceData": "Introduce your data",
+    "email": "Email address",
+    "insertEmail": "Insert email address",
+    "password": "Password",
+    "insertPassword": "Insert password",
+    "signUp": "Sign up",
+    "forgotPassword": "Forgot password?",
+    "logIn": "Log in"
+  },
+  "userSignupView": {
+    "confirmEmail": "An email was sent with a link to confirm your email address",
+    "signUpError": "Error signing up. Please try again.",
+    "introduceData": "Introduce your data",
+    "fullName": "Full name",
+    "insertFullName": "Insert full name",
+    "email": "Email address",
+    "insertEmail": "Insert email address",
+    "password": "Password",
+    "validPassword": "Valid password",
+    "invalidPassword": "Password must be at least 8 characters long and include at least one uppercase letter and one special character",
+    "confirmPassword": "Confirm password",
+    "passwordsMatch": "Passwords match",
+    "passwordsDontMatch": "Passwords don't match!",
+    "phoneNumber": "Phone number",
+    "insertPhoneNumber": "Insert phone number",
+    "logIn": "Log in",
+    "signUp": "Sign up"
+  },
+  "wishlistView": {
+    "wishlist": "Wishlist",
+    "clear": "Clear",
+    "emptyWishlist": "Your wishlist is empty"
+  }
+}

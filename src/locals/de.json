@@ -1,0 +1,308 @@
+{
+  "trashBinButton": {
+    "remove": "Entfernen"
+  },
+  "userButton": {
+    "user": "Benutzer",
+    "logIn": "Anmelden",
+    "myAccount": "Mein Konto",
+    "administratorDashboard": "Admin-Dashboard",
+    "logOut": "Abmelden"
+  },
+
+  "catalogProductContainer": {
+    "day": "Tag"
+  },
+  "categoryContainer": {
+    "belongsTo": "Gehört zu"
+  },
+  "productContainer": {
+    "category": "Kategorie",
+    "brand": "Marke",
+    "model": "Modell",
+    "price": "Preis",
+    "day": "Tag"
+  },
+
+  "categoriesNavigationBar": {
+    "all": "Alle"
+  },
+
+  "popup": {
+    "submitError": "Fehler beim Absenden",
+    "deleteSuccess": "Gelöscht"
+  },
+  "categoryPopup": {
+    "createSuccess": "Kategorie erfolgreich erstellt",
+    "editSuccess": "Kategorie erfolgreich bearbeitet",
+    "elemAlreadyExists": "Kategorie mit dem gleichen Namen existiert bereits!",
+    "editCategory": "Kategorie bearbeiten",
+    "newCategory": "Neue Kategorie",
+    "name": "Name",
+    "insertName": "Name eingeben",
+    "description": "Beschreibung",
+    "insertDescription": "Beschreibung eingeben",
+    "parentId": "Übergeordnete Kategorie",
+    "cancel": "Abbrechen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen"
+  },
+  "deletePopup": {
+    "areYouSure": "Möchtest du es wirklich löschen?",
+    "cancel": "Abbrechen",
+    "delete": "Löschen"
+  },
+  "incidentPopup": {
+    "createSuccess": "Vorfall erfolgreich gemeldet",
+    "editSuccess": "Vorfall erfolgreich aktualisiert",
+    "elemAlreadyExists": "Vorfall für diese Mietanfrage existiert bereits!",
+    "updateIncidentStatus": "Status des Vorfalls aktualisieren",
+    "tellUsAbout": "Erzähle uns vom Vorfall",
+    "type": "Typ",
+    "insertDescription": "Problembeschreibung",
+    "status": "Status",
+    "Open": "Offen",
+    "Closed": "Geschlossen",
+    "cancel": "Abbrechen",
+    "report": "Melden",
+    "edit": "Aktualisieren"
+  },
+  "itemPopup": {
+    "createSuccess": "Artikel erfolgreich erstellt und zum Produkt hinzugefügt",
+    "editSuccess": "Artikel erfolgreich bearbeitet",
+    "elemAlreadyExists": "Artikel mit dieser Seriennummer existiert bereits!",
+    "editItem": "Artikel bearbeiten",
+    "newItem": "Neuer Artikel",
+    "serialNumber": "Seriennummer",
+    "insertSerialNumber": "Seriennummer eingeben",
+    "product": "Produkt",
+    "status": "Status",
+    "cancel": "Abbrechen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen"
+  },
+  "logOutPopup": {
+    "logOutMsg": "Du wurdest abgemeldet",
+    "areYouSure": "Möchtest du dich wirklich abmelden?",
+    "no": "Nein",
+    "yes": "Ja"
+  },
+  "productPopup": {
+    "createSuccess": "Produkt erfolgreich erstellt und zum Katalog hinzugefügt",
+    "editSuccess": "Produkt erfolgreich bearbeitet",
+    "elemAlreadyExists": "Produkt mit diesem Namen existiert bereits!",
+    "uploadImageError": "Fehler beim Hochladen des Bildes. Bitte versuche es erneut.",
+    "editProduct": "Produkt bearbeiten",
+    "newProduct": "Neues Produkt",
+    "name": "Name",
+    "insertName": "Name eingeben",
+    "description": "Beschreibung",
+    "insertDescription": "Beschreibung eingeben",
+    "dailyPrice": "Tagespreis",
+    "insertDailyPrice": "Tagespreis eingeben",
+    "brand": "Marke",
+    "insertBrand": "Marke eingeben",
+    "model": "Modell",
+    "insertModel": "Modell eingeben",
+    "category": "Kategorie",
+    "image": "Bild",
+    "insertImage": "Bild einfügen",
+    "cancel": "Abbrechen",
+    "edit": "Bearbeiten",
+    "create": "Erstellen"
+  },
+  "reviewPopup": {
+    "createSuccess": "Bewertung erfolgreich veröffentlicht",
+    "editSuccess": "Bewertung erfolgreich bearbeitet",
+    "elemAlreadyExists": "Du hast bereits dieses Produkt bewertet!",
+    "giveOpinion": "Teile deine Meinung",
+    "insertComments": "Kommentare hinzufügen",
+    "cancel": "Abbrechen",
+    "post": "Absenden"
+  },
+
+  "productStatus": {
+    "outOfStock": "Nicht vorrätig",
+    "lastUnits": "Letzte Einheiten!",
+    "inStock": "Vorrätig",
+    "unknown": "Unbekannter Bestand"
+  },
+  "itemStatus": {
+    "operational": "Funktionsfähig",
+    "nonOperational": "Nicht funktionsfähig"
+  },
+  "rentalStatus": {
+    "requested": "Angefragt",
+    "inProgress": "In Bearbeitung",
+    "completed": "Abgeschlossen",
+    "unknown": "Unbekannter Status"
+  },
+  "incidentTypes": {
+    "payment": "Zahlung",
+    "productNotReceived": "Produkt nicht erhalten",
+    "productLost": "Produkt verloren",
+    "productDamaged": "Produkt beschädigt",
+    "other": "Andere"
+  },
+  "incidentStatus": {
+    "open": "Offen",
+    "closed": "Geschlossen"
+  },
+  "reviewStatus": {
+    "reviewed": "Bewertet",
+    "notReviewed": "Nicht bewertet",
+    "cantReview": "Kann noch nicht bewertet werden",
+    "unknown": "Unbekannter Status"
+  },
+
+  "cartView": {
+    "notEnoughStock": "Nicht genügend Bestand!",
+    "createRentalSuccess": "Miete erfolgreich angefordert!",
+    "createRentalError": "Fehler bei der Mietanfrage. Bitte versuche es erneut.",
+    "cart": "Warenkorb",
+    "clearCart": "Warenkorb leeren",
+    "day": "Tag",
+    "quantity": "Einheiten",
+    "select": "Auswählen",
+    "total": "Gesamt",
+    "proceedToCheckout": "Zur Kasse"
+  },
+  "catalogView": {
+    "searchResults": "Suchergebnisse",
+    "welcome": "Willkommen bei Photo&Film4You!",
+    "shortMessage": "Entdecke unsere Auswahl an hochwertiger Fotoausrüstung und finde die perfekten Werkzeuge, um unvergessliche Momente festzuhalten.",
+    "mainMessage": "Ob Profi oder Enthusiast – hier findest du die ideale Ausrüstung für jedes Projekt: von modernen Kameras über Objektive, Stative, Beleuchtung und wichtiges Zubehör. Unser Katalog erfüllt vielfältige Bedürfnisse von Portrait über Landschaften, Events bis zur Audiovisuellen Produktion.",
+    "mission": "Wir sind begeistert von Fotografie und möchten dir eine intuitive und zugängliche Erfahrung bieten, damit du die Ausrüstung findest, die am besten zu deinem Stil und Bedarf passt.",
+    "searchProduct": "Produkt suchen",
+    "priceAscending": "Preis aufsteigend",
+    "priceDescending": "Preis absteigend",
+    "clearOrder": "Sortierung löschen",
+    "emptySection": "Dieser Abschnitt ist leer"
+  },
+  "dashboardView": {
+    "myProfile": "Mein Profil",
+    "rentalRequests": "Mietanfragen",
+    "incidents": "Vorfallberichte",
+    "reviews": "Bewertungen",
+    "manageCatalog": "Katalog verwalten",
+    "categories": "Kategorien",
+    "products": "Produkte",
+    "items": "Artikel",
+    "menu": "Menü"
+  },
+  "forgotPasswordView": {
+    "resetSuccess": "Eine E-Mail mit Link zum Zurücksetzen wurde verschickt. Bitte überprüfe dein Postfach.",
+    "resetError": "Fehler beim Zurücksetzen des Passworts. Bitte versuche es erneut.",
+    "resetPassword": "Passwort zurücksetzen",
+    "email": "E-Mail-Adresse",
+    "insertEmail": "E-Mail eingeben",
+    "goBack": "Zurück",
+    "sendResetLink": "Link senden"
+  },
+  "incidentsView": {
+    "incidents": "Vorfallberichte",
+    "noIncidents": "Es gibt noch keine Vorfälle",
+    "goToRental": "Zur Miete wechseln"
+  },
+  "manageCatalogElementView": {
+    "categories": "Kategorien",
+    "products": "Produkte",
+    "items": "Artikel",
+    "edit": "Bearbeiten",
+    "addNew": "Neu hinzufügen",
+    "noCategories": "Es gibt noch keine Kategorien oder Unterkategorien",
+    "noItems": "Es gibt noch keine Artikel",
+    "noProducts": "Es gibt noch keine Produkte"
+  },
+  "productDetailsView": {
+    "selectDates": "Daten auswählen",
+    "alreadyInCart": "Dieses Produkt ist bereits im Warenkorb",
+    "addToCartSuccess": "Produkt wurde zum Warenkorb hinzugefügt!",
+    "addToCartError": "Fehler beim Hinzufügen zum Warenkorb. Bitte versuche es erneut.",
+    "price": "Preis",
+    "day": "Tag",
+    "select": "Auswählen",
+    "hearFromCustomers": "Kundenmeinungen",
+    "postReview": "Rezension schreiben",
+    "noReviews": "Es gibt noch keine Rezensionen"
+  },
+  "profileView": {
+    "emailAddressInvalid": "E-Mail-Adresse ist ungültig",
+    "tooManyEmailChangeRequests": "Zu viele Anfragen zum E-Mail-Ändern. Bitte versuche es später erneut.",
+    "editProfileError": "Fehler beim Aktualisieren des Profils. Bitte versuche es erneut.",
+    "editProfileSuccess": "Profil wurde erfolgreich bearbeitet!",
+    "changePfpError": "Fehler beim Ändern des Profilbilds. Bitte versuche es erneut.",
+    "changePasswordSuccess": "Eine E-Mail mit Link zum Ändern wurde verschickt",
+    "changePasswordError": "Fehler beim Ändern des Passworts. Bitte versuche es erneut.",
+    "changePfp": "Profilbild ändern",
+    "hello": "Hallo",
+    "fullName": "Vollständiger Name",
+    "insertFullName": "Namen eingeben",
+    "email": "E-Mail-Adresse",
+    "insertEmail": "E-Mail eingeben",
+    "phoneNumber": "Telefonnummer",
+    "insertPhoneNumber": "Telefonnummer eingeben",
+    "changePassword": "Passwort ändern",
+    "editProfile": "Profil bearbeiten"
+  },
+  "rentalsView": {
+    "rentalRequests": "Mietanfragen",
+    "noRentals": "Es gibt keine Mietanfragen",
+    "help": "Hilfe",
+    "noIncident": "Keine Vorfälle"
+  },
+  "resetPasswordView": {
+    "resetSuccess": "Passwort wurde erfolgreich zurückgesetzt!",
+    "resetError": "Fehler beim Zurücksetzen des Passworts. Bitte versuche es erneut.",
+    "resetPassword": "Passwort zurücksetzen",
+    "newPassword": "Neues Passwort",
+    "validPassword": "Gültiges Passwort",
+    "invalidPassword": "Das Passwort muss mindestens 8 Zeichen lang sein und mindestens einen Großbuchstaben und ein Sonderzeichen enthalten",
+    "confirmPassword": "Passwort bestätigen",
+    "passwordsMatch": "Passwörter stimmen überein",
+    "passwordsDontMatch": "Passwörter stimmen nicht überein!",
+    "reset": "Zurücksetzen"
+  },
+  "reviewsView": {
+    "reviews": "Bewertungen",
+    "noReviews": "Es gibt noch keine Bewertungen"
+  },
+  "userLoginView": {
+    "emailNotConfirmed": "Bitte bestätige deine E-Mail vor dem Anmelden",
+    "invalidCredentials": "Ungültige Zugangsdaten",
+    "logInError": "Fehler beim Anmelden. Bitte versuche es erneut.",
+    "hello": "Hallo",
+    "introduceData": "Gib deine Daten ein",
+    "email": "E-Mail-Adresse",
+    "insertEmail": "E-Mail eingeben",
+    "password": "Passwort",
+    "insertPassword": "Passwort eingeben",
+    "signUp": "Registrieren",
+    "forgotPassword": "Passwort vergessen?",
+    "logIn": "Anmelden"
+  },
+  "userSignupView": {
+    "confirmEmail": "Eine E-Mail mit Link zur Bestätigung wurde verschickt",
+    "signUpError": "Fehler bei der Registrierung. Bitte versuche es erneut.",
+    "introduceData": "Gib deine Daten ein",
+    "fullName": "Vollständiger Name",
+    "insertFullName": "Namen eingeben",
+    "email": "E-Mail-Adresse",
+    "insertEmail": "E-Mail eingeben",
+    "password": "Passwort",
+    "validPassword": "Gültiges Passwort",
+    "invalidPassword": "Passwort muss mindestens 8 Zeichen lang sein und mindestens einen Großbuchstaben und ein Sonderzeichen enthalten",
+    "confirmPassword": "Passwort bestätigen",
+    "passwordsMatch": "Passwörter stimmen überein",
+    "passwordsDontMatch": "Passwörter stimmen nicht überein!",
+    "phoneNumber": "Telefonnummer",
+    "insertPhoneNumber": "Telefonnummer eingeben",
+    "logIn": "Anmelden",
+    "signUp": "Registrieren"
+  },
+  "wishlistView": {
+    "wishlist": "Wunschliste",
+    "clear": "Leeren",
+    "emptyWishlist": "Deine Wunschliste ist leer"
+  }
+}

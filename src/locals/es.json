@@ -1,0 +1,308 @@
+{
+  "trashBinButton": {
+    "remove": "Eliminar"
+  },
+  "userButton": {
+    "user": "Usuario",
+    "logIn": "Iniciar sesión",
+    "myAccount": "Mi cuenta",
+    "administratorDashboard": "Dashboard de administrador",
+    "logOut": "Cerrar sesión"
+  },
+
+  "catalogProductContainer": {
+    "day": "día"
+  },
+  "categoryContainer": {
+    "belongsTo": "Pertenece a"
+  },
+  "productContainer": {
+    "category": "Categoría",
+    "brand": "marca",
+    "model": "Modelo",
+    "price": "Precio",
+    "day": "día"
+  },
+
+  "categoriesNavigationBar": {
+    "all": "Todos"
+  },
+
+  "popup": {
+    "submitError": "Error enviando datos",
+    "deleteSuccess": "Eliminado"
+  },
+  "categoryPopup": {
+    "createSuccess": "Categoría creada correctamente",
+    "editSuccess": "Categorría editada correctamente",
+    "elemAlreadyExists": "¡Ya existe una categoría con el mismo nombre!",
+    "editCategory": "Editar categoría",
+    "newCategory": "Nueva categoría",
+    "name": "Nombre",
+    "insertName": "Ingresar nombre",
+    "description": "Descripción",
+    "insertDescription": "Ingresar descripción",
+    "parentId": "Categoría padre",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "create": "Crear"
+  },
+  "deletePopup": {
+    "areYouSure": "¿Estás seguro de que quieres eliminarlo?",
+    "cancel": "Cancelar",
+    "delete": "Eliminar"
+  },
+  "incidentPopup": {
+    "createSuccess": "Incidente reportado correctamente",
+    "editSuccess": "Incidente actualizado correctamente",
+    "elemAlreadyExists": "¡Ya existe una incidencia para esta solicitud de alquiler!",
+    "updateIncidentStatus": "Actualizar estado de la incidencia",
+    "tellUsAbout": "Cuéntanos sobre la incidencia",
+    "type": "Tipo",
+    "insertDescription": "Describe el problema",
+    "status": "Estado",
+    "Open": "Abierta",
+    "Closed": "Cerrada",
+    "cancel": "Cancelar",
+    "report": "Reportar",
+    "edit": "Actualizar"
+  },
+  "itemPopup": {
+    "createSuccess": "Unidad creada correctamente y añadida al producto",
+    "editSuccess": "Unidad editada correctamente",
+    "elemAlreadyExists": "¡Ya existe una unidad con el mismo número de serie!",
+    "editItem": "Editar unidad",
+    "newItem": "Nueva unidad",
+    "serialNumber": "Número de serie",
+    "insertSerialNumber": "Ingresar número de serie",
+    "product": "Producto",
+    "status": "Estado",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "create": "Crear"
+  },
+  "logOutPopup": {
+    "logOutMsg": "Has cerrado la sesión",
+    "areYouSure": "¿Estás seguro de que quieres cerrar sesión?",
+    "no": "No",
+    "yes": "Sí"
+  },
+  "productPopup": {
+    "createSuccess": "Producto creado correctamente y añadido al catálogo",
+    "editSuccess": "Producto editado correctamente",
+    "elemAlreadyExists": "¡Ya existe un producto con el mismo nombre!",
+    "uploadImageError": "Error al subir la imagen. Por favor, inténtalo de nuevo.",
+    "editProduct": "Editar producto",
+    "newProduct": "Nuevo producto",
+    "name": "Nombre",
+    "insertName": "Ingresar nombre",
+    "description": "Descripción",
+    "insertDescription": "Ingresar descripción",
+    "dailyPrice": "Precio diario",
+    "insertDailyPrice": "Ingresar precio diario",
+    "brand": "Marca",
+    "insertBrand": "Ingresar marca",
+    "model": "Modelo",
+    "insertModel": "Ingresar modelo",
+    "category": "Categoría",
+    "image": "Imagen",
+    "insertImage": "Ingresar imagen",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "create": "Crear"
+  },
+  "reviewPopup": {
+    "createSuccess": "Valoración publicada correctamente",
+    "editSuccess": "Valoración editada correctamente",
+    "elemAlreadyExists": "¡Ya has valorado este producto!",
+    "giveOpinion": "Comparte tu opinión",
+    "insertComments": "Añade algunos comentarios",
+    "cancel": "Cancelar",
+    "post": "Publicar"
+  },
+
+  "productStatus": {
+    "outOfStock": "Fuera de stock",
+    "lastUnits": "Últimas unidades!",
+    "inStock": "En stock",
+    "unknown": "Stock desconocido"
+  },
+  "itemStatus": {
+    "operational": "Operacional",
+    "nonOperational": "No operacional"
+  },
+  "rentalStatus": {
+    "requested": "Solicitado",
+    "inProgress": "En progreso",
+    "completed": "Completado",
+    "unknown": "Estado desconocido"
+  },
+  "incidentTypes": {
+    "payment": "Pago",
+    "productNotReceived": "Producto no recibido",
+    "productLost": "Producto perdido",
+    "productDamaged": "Producto dañado",
+    "other": "Otro"
+  },
+  "incidentStatus": {
+    "open": "Abierta",
+    "closed": "Cerrada"
+  },
+  "reviewStatus": {
+    "reviewed": "Valorado",
+    "notReviewed": "No valorado",
+    "cantReview": "No puedes valorarlo aún",
+    "unknown": "Estado desconocido"
+  },
+
+  "cartView": {
+    "notEnoughStock": "¡No hay suficientes en stock!",
+    "createRentalSuccess": "¡El alquiler fue solicitado correctamente!",
+    "createRentalError": "Error solicitando el alquiler. Por favor, inténtalo de nuevo.",
+    "cart": "Carrito",
+    "clearCart": "Vaciar carrito",
+    "day": "día",
+    "quantity": "Unidades",
+    "select": "Seleccionar",
+    "total": "Total",
+    "proceedToCheckout": "Proceder al pago"
+  },
+  "catalogView": {
+    "searchResults": "Resultados de búsqueda",
+    "welcome": "Bienvenido a Photo&Film4You!",
+    "shortMessage": "Explora nuestra selección de equipo fotográfico de alta calidad y encuentra las herramientas perfectas para capturar momentos inolvidables.",
+    "mainMessage": "Ya seas profesional o aficionado, aquí encontrarás el equipo ideal para cualquier proyecto: desde cámaras de última generación hasta lentes, trípodes, iluminación y otros accesorios esenciales. Nuestro catálogo está diseñado para cubrir diversas necesidades, ya sea fotografía de retrato, paisajes, eventos o producción audiovisual.",
+    "mission": "Somos apasionamos por la fotografía y queremos ofrecerte una experiencia intuitiva y accesible para que puedas explorar, comparar y seleccionar el equipo que mejor se adapte a tu estilo y necesidades.",
+    "searchProduct": "Buscar producto",
+    "priceAscending": "Precio ascendente",
+    "priceDescending": "Precio descendente",
+    "clearOrder": "Borrar orden",
+    "emptySection": "Esta sección está vacía"
+  },
+  "dashboardView": {
+    "myProfile": "Mi perfil",
+    "rentalRequests": "Solicitudes de alquiler",
+    "incidents": "Incidencias",
+    "reviews": "Valoraciones",
+    "manageCatalog": "Gestionar catálogo",
+    "categories": "Categorías",
+    "products": "Productos",
+    "items": "Unidades",
+    "menu": "Menú"
+  },
+  "forgotPasswordView": {
+    "resetSuccess": "Se ha enviado un correo con un enlace de restauración. Por favor, revisa tu bandeja de entrada.",
+    "resetError": "Error restableciendo tu contraseña. Por favor, inténtalo de nuevo.",
+    "resetPassword": "Restablecer contraseña",
+    "email": "Email",
+    "insertEmail": "Ingresar email",
+    "goBack": "Volver",
+    "sendResetLink": "Enviar enlace de restauración"
+  },
+  "incidentsView": {
+    "incidents": "Incidencias",
+    "noIncidents": "Aún no hay reportes de incidencias",
+    "goToRental": "Ir al alquiler"
+  },
+  "manageCatalogElementView": {
+    "categories": "Categorías",
+    "products": "Productos",
+    "items": "Unidades",
+    "edit": "Editar",
+    "addNew": "Añadir nuevo",
+    "noCategories": "Aún no hay categorías o subcategorías",
+    "noItems": "Aún no hay unidades",
+    "noProducts": "Aún no hay productos"
+  },
+  "productDetailsView": {
+    "selectDates": "Seleccionar fechas",
+    "alreadyInCart": "Este producto ya está en tu carrito",
+    "addToCartSuccess": "¡El producto fue añadido a tu carrito!",
+    "addToCartError": "Error añadiendo el producto a tu carrito. Por favor, inténtalo de nuevo.",
+    "price": "Precio",
+    "day": "día",
+    "select": "Seleccionar",
+    "hearFromCustomers": "¡Escucha de los clientes!",
+    "postReview": "Publicar una valoración",
+    "noReviews": "Aún no hay valoraciones"
+  },
+  "profileView": { 
+    "emailAddressInvalid": "La dirección de email no es válida",
+    "tooManyEmailChangeRequests": "Demasiadas solicitudes de cambio de correo. Por favor, inténtalo de nuevo más tarde.",
+    "editProfileError": "Error actualizando tu perfil. Por favor, inténtalo de nuevo.",
+    "editProfileSuccess": "¡Perfil actualizado correctamente!",
+    "changePfpError": "Error actualizando tu perfil. Por favor, inténtalo de nuevo.",
+    "changePasswordSuccess": "Se ha enviado un correo con un enlace para restablecer tu contraseña",
+    "changePasswordError": "Error restableciendo tu contraseña. Por favor, inténtalo de nuevo.",
+    "changePfp": "Cambiar foto de perfil",
+    "hello": "Hola",
+    "fullName": "Nombre completo",
+    "insertFullName": "Ingresar nombre completo",
+    "email": "Email",
+    "insertEmail": "Ingresar email",
+    "phoneNumber": "Número de teléfono",
+    "insertPhoneNumber": "Ingresar número de teléfono",
+    "changePassword": "Cambiar contraseña",
+    "editProfile": "Editar perfil"
+  },
+  "rentalsView": {
+    "rentalRequests": "Solicitudes de alquiler",
+    "noRentals": "No hay solicitudes de alquiler",
+    "help": "Ayuda",
+    "noIncident": "No tiene incidencia"
+  },
+  "resetPasswordView": {
+    "resetSuccess": "¡Contraseña restablecida correctamente!",
+    "resetError": "Error restableciendo tu contraseña. Por favor, inténtalo de nuevo.",
+    "resetPassword": "Restablecer contraseña",
+    "newPassword": "Nueva contraseña",
+    "validPassword": "Contraseña válida",
+    "invalidPassword": "La contraseña debe contener al menos 8 caracteres e incluir al menos una mayúscula y un carácter especial",
+    "confirmPassword": "Confirmar contraseña",
+    "passwordsMatch": "Las contraseñas coinciden",
+    "passwordsDontMatch": "¡Las contraseñas no coinciden!",
+    "reset": "Restablecer"
+  },
+  "reviewsView": {
+    "reviews": "Valoraciones",
+    "noReviews": "Aún no hay valoraciones"
+  },
+  "userLoginView": {
+    "emailNotConfirmed": "Por favor, confirma tu email antes de iniciar sesión",
+    "invalidCredentials": "Credenciales inválidos",
+    "logInError": "Error iniciando sesión. Por favor, inténtalo de nuevo.",
+    "hello": "Hola",
+    "introduceData": "Introduce tus datos",
+    "email": "Dirección de email",
+    "insertEmail": "Ingresar dirección de email",
+    "password": "Contraseña",
+    "insertPassword": "Ingresar contraseña",
+    "signUp": "Registrarse",
+    "forgotPassword": "¿Olvidaste la contraseña?",
+    "logIn": "Iniciar sesión"
+  },
+  "userSignupView": {
+    "confirmEmail": "Se ha enviado un correo con un enlace para confirmar tu dirección de email",
+    "signUpError": "Error registrando. Por favor, inténtalo de nuevo.",
+    "introduceData": "Introduce tus datos",
+    "fullName": "Nombre completo",
+    "insertFullName": "Ingresar nombre completo",
+    "email": "Dirección de email",
+    "insertEmail": "Ingresar dirección de email",
+    "password": "Contraseña",
+    "validPassword": "Contraseña válida",
+    "invalidPassword": "La contraseña debe contener al menos 8 caracteres e incluir al menos una mayúscula y un carácter especial",
+    "confirmPassword": "Confirmar contraseña",
+    "passwordsMatch": "Las contraseñas coinciden",
+    "passwordsDontMatch": "¡Las contraseñas no coinciden!",
+    "phoneNumber": "Número de teléfono",
+    "insertPhoneNumber": "Ingresar número de teléfono",
+    "logIn": "Iniciar sesión",
+    "signUp": "Registrarse"
+  },
+  "wishlistView": {
+    "wishlist": "Lista de deseos",
+    "clear": "Vaciar",
+    "emptyWishlist": "Tu lista de deseaos está vacía"
+  }
+}

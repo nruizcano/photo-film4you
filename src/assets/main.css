@@ -1,0 +1,162 @@
+@import './base.css';
+@import './containers.css';
+@import './dropdown.css';
+@import './forms.css';
+@import './popups.css';
+
+:root {
+  --accent-light: #0e283f;
+  --accent-dark: white;
+}
+
+#app {
+  margin: 0 auto;
+  font-weight: normal;
+  min-height: 100vh;
+}
+
+main {
+  align-items: center;
+  margin: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--accent-light);
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin-bottom: 3rem;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 1.25rem;
+}
+
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4,
+.dark h5,
+.dark h6 {
+  color: var(--accent-dark);
+}
+
+a {
+  color: rgba(14, 40, 63, 0.8);
+  font-size: 1rem;
+  font-weight: 500;
+  user-select: none;
+}
+
+.dark a {
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.activeLink {
+  color: var(--accent-light);
+}
+
+.dark .activeLink {
+  color: var(--accent-dark);
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  color: black;
+  min-width: fit-content;
+  border-radius: 0.2rem;
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.05);
+  outline: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+button:hover {
+  box-shadow: 0 0 0 1px rgb(174, 182, 194);
+}
+
+.mini-button {
+  padding: 0rem 0.5rem;
+}
+
+section {
+  padding: 4rem;
+  background-color: rgba(71, 85, 105, 7%);
+}
+
+.dark section {
+  background-color: rgba(71, 85, 105, 20%);
+}
+
+.editing-section {
+  background-color: rgba(30, 64, 175, 30%);
+}
+
+.dark .editing-section {
+  background-color: rgba(30, 64, 175, 30%);
+}
+
+.deleting-section {
+  background-color: rgba(239, 68, 68, 30%);
+}
+
+.dark .deleting-section {
+  background-color: rgba(252, 165, 165, 40%);
+}
+
+table {
+  width: 100%;
+}
+
+table > * + * {
+  border-top: 1px solid #6b7280;
+}
+
+.dark table > * + * {
+  border-top: 1px solid #9ca3af;
+}
+
+tr {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+tr:hover {
+  background-color: rgba(156, 163, 175, 0.3);
+}
+
+.dark tr:hover {
+  background-color: rgba(51, 65, 85, 0.3);
+}
+
+td {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+@media (hover: hover) {
+  a:hover,
+  li:hover {
+    color: var(--accent-light);
+  }
+  .dark a:hover,
+  .dark li:hover {
+    color: var(--accent-dark);
+  }
+}
